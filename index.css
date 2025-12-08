@@ -1,0 +1,162 @@
+
+body {
+    margin: 0px;
+}
+
+.all {
+    display: flex;
+    font-family: Roboto, sans-serif;
+}
+
+.text {
+    font-family: Roboto, serif;
+}
+
+.item {
+    flex: 1;
+    background-color: cadetblue;
+
+}
+
+.top {
+    background-color: cadetblue;
+    display: flex;
+    padding-right: 75px;
+    padding-left: 75px;
+    border-style: solid;
+    border-color: green;
+    border-width: 5px;
+}
+
+.topTEXT {
+    font-size: 36px;
+    color: lightblue;
+}
+
+.middleTEXT {
+    align-items: center;
+    color: lightcyan;
+}
+
+.container1 {
+    background-color: cadetblue;
+}
+
+.anitem {
+    flex: 1;
+}
+
+.top1 {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.top2 {
+    display: flex;
+    justify-content: right;
+    align-items: flex-end;
+
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    width: 750px;
+
+}
+
+.button {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: red;
+    border-radius: 1px;
+
+}
+
+.button:hover {
+    color: chartreuse;
+    background-color: darkgreen;
+    cursor: crosshair;
+}
+
+.header {
+    border-style: solid;
+    border-color: red;
+    border-width: 5px;
+    display: flex;
+    flex-direction: row;
+    text-decoration: darkblue;
+    margin-bottom: 32px;
+}
+
+.headerheader {
+
+    display: flex;
+    justify-content: left;
+    margin-left: 75px;
+    font-size: 24px;
+}
+
+.headerlinks {
+
+    display: flex;
+    justify-content: right;
+    margin-right: 75px;
+    gap: 50px;
+    padding-bottom: 20px;
+}
+
+.middle {
+    display: flex;
+    flex-direction: column;
+
+    background-color: aliceblue;
+    align-items: center;
+}
+
+.item2 {
+    flex: 1;
+    width: 200px;
+    margin-bottom: 50px;
+}
+
+/*
+.middle1 {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}*/
+.middle1 {
+    display: flex;
+    justify-content: flex-start;
+    align-content: flex-start;
+    flex-direction: row;
+
+    font-weight: 900;
+    font-size: 36px;
+}
+
+.middle2 {
+    display: flex;
+
+    gap: 50px;
+    flex-direction: row;
+    margin-bottom: 16px;
+}
+
+.middle3 {
+    display: flex;
+    flex-direction: row;
+    align-content: space-evenly;
+    justify-content: center;
+}
+
+.quote {
+    background-color: darkgray;
+    text-align: center;
+}
